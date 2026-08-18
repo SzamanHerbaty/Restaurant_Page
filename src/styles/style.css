@@ -35,6 +35,8 @@ h1{
   font-size: 2.5rem;  
 }
 
+
+/* NAGŁÓWEK */
 header{
     background-color: var(--color-text-heading);
     padding: 20px 0;
@@ -65,21 +67,26 @@ button:hover{
     background-color: var(--color-accent-hover);
 }
 
-#content{
+/* CONTENT */
+
+#content-section{
     margin-top: 30px;
     display: flex;
     align-items: center;
     flex-direction: column;
     flex: 1;
+
+    
 }
 
-.Home{
+.content{
     width: 70%;
     display: flex;
     flex-direction: column;
     gap: 20px;
     padding: 20px;
     position: relative;
+    align-items: center;
 }
 
 .corner-border-div {
@@ -107,6 +114,26 @@ button:hover{
         /* Prawy Dolny */
         linear-gradient(var(--c), var(--c)) bottom right / var(--l) var(--b) no-repeat,
         linear-gradient(var(--c), var(--c)) bottom right / var(--b) var(--l) no-repeat;
+}
+
+
+/* MENU */
+
+h3{
+    font-size: 1.4rem;
+}
+
+h4{
+    font-size: 1.15rem;
+}
+
+.menu_items{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--color-text-heading);
 }
 
 
