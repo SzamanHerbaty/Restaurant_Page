@@ -1,15 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+:root {
+  --color-bg-main: #faf4ea;      
+  --color-text-body: #6c3f26;    
+  --color-text-heading: #975935; 
+  --color-accent-primary: #fed920; 
+  --color-accent-hover: #ebb912; 
+}
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-weight: 700; 
+  line-height: 1.1; 
+  text-wrap: balance; 
+}
+
 body{
-    background-color: #c9cba3;
+    background-color: var(--color-bg-main);
+    min-height: 100vh;
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+  font-size: 2.5rem;  
+}
+
+header{
+    background-color: var(--color-text-heading);
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: var(--color-bg-main);
+}
+nav{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
 }
 
 button{
-    padding: 20px 5px;
-    background-color: #9f8d6a;
+    font-size: 1rem;
+    min-width: 150px;
+    padding: 10px;
+    background-color: var(--color-accent-primary);
     border: none;
+    border-radius: 15px;
+    font-family: "Comfortaa", sans-serif;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--color-accent-hover);
+}
+
+#content{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex: 1;
+}
+
+.Home{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+}
+
+.corner-border-div {
+    /* Zmienne konfiguracyjne - zmień je, by dopasować wygląd! */
+    --b: 6px;      /* Grubość obramowania (border thickness) */
+    --l: 40px;     /* Długość linii w rogu (line length) */
+    --c: var(--color-accent-hover);  /* Kolor obramowania (np. Twój miodowy żółty) */
+
+    padding: 30px; /* Odstęp tekstu od rogów */
+    
+    /* Magia tła - 2 linie na każdy z 4 rogów */
+    background:
+        /* Lewy Górny */
+        linear-gradient(var(--c), var(--c)) top left / var(--l) var(--b) no-repeat,
+        linear-gradient(var(--c), var(--c)) top left / var(--b) var(--l) no-repeat,
+        
+        /* Prawy Górny */
+        linear-gradient(var(--c), var(--c)) top right / var(--l) var(--b) no-repeat,
+        linear-gradient(var(--c), var(--c)) top right / var(--b) var(--l) no-repeat,
+        
+        /* Lewy Dolny */
+        linear-gradient(var(--c), var(--c)) bottom left / var(--l) var(--b) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom left / var(--b) var(--l) no-repeat,
+        
+        /* Prawy Dolny */
+        linear-gradient(var(--c), var(--c)) bottom right / var(--l) var(--b) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom right / var(--b) var(--l) no-repeat;
+}
+
+
+img{
+    width: 100%;
+    max-width: 600px;
+    align-self: center;
+}
+
+h2{
+    font-size: 1.8rem;
+}
+
+footer {
+    background-color: var(--color-text-heading);
+    color: var(--color-bg-main);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    margin-top: 30px;
 }
