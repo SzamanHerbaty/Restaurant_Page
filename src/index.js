@@ -1,15 +1,44 @@
 import "./styles/style.css"
-import homeOutput from "./home.js";
+import displayHome from "./home.js";
 import menuOutput from "./menu.js";
 import contactOutput from "./contact.js";
 
 const homeBtn = document.querySelector("#home");
 const menuBtn = document.querySelector("#menu");
 const contactBtn = document.querySelector("#contact");
+const content = document.querySelector(".content");
 
+let currentTab = "home";
 
-homeBtn.addEventListener("click", homeOutput);
+displayHome();
 
-menuBtn.addEventListener("click", menuOutput);
+function clearContent() {
+    content.innerHTML="";
+}
 
-contactBtn.addEventListener("click", contactOutput);
+homeBtn.addEventListener("click", () =>{
+    if (currentTab === "home") {
+        return;
+    }
+    currentTab = "home";
+    clearContent();
+    displayHome();
+});
+
+menuBtn.addEventListener("click", () => {
+    if (currentTab === "menu") {
+        return;
+    }
+    currentTab = "menu";
+    clearContent();
+    menuOutput();
+});
+
+contactBtn.addEventListener("click", () => {
+    if (currentTab === "contact") {
+        return;
+    }
+    currentTab = "contact";
+    clearContent();
+    contactOutput();
+});
