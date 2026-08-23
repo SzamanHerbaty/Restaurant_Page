@@ -1,5 +1,8 @@
-function menuOutput(){
-    console.log("menu clicked")
+function menuDisplay(){
+    
+    
+
+
 }
 
-export default menuOutput;
+export default menuDisplay;

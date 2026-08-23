@@ -22,7 +22,7 @@ function displayHome(){
     const heading_1 = document.createElement("h2");
     const heading_2 = document.createElement("h2");
     
-    /* PARAGRAPHS*/
+    /* PARAGRAPHS */
 
     const paragraph_1 = document.createElement("p");
     const paragraph_2 = document.createElement("p");
