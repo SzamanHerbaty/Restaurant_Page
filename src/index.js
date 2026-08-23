@@ -1,7 +1,7 @@
 import "./styles/style.css"
 import displayHome from "./home.js";
 import menuDisplay from "./menu.js";
-import contactOutput from "./contact.js";
+import contactDisplay from "./contact.js";
 
 const homeBtn = document.querySelector("#home");
 const menuBtn = document.querySelector("#menu");
@@ -40,5 +40,5 @@ contactBtn.addEventListener("click", () => {
     }
     currentTab = "contact";
     clearContent();
-    contactOutput();
+    contactDisplay();
 });
