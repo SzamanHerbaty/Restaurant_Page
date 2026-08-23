@@ -1,6 +1,6 @@
 import "./styles/style.css"
 import displayHome from "./home.js";
-import menuOutput from "./menu.js";
+import menuDisplay from "./menu.js";
 import contactOutput from "./contact.js";
 
 const homeBtn = document.querySelector("#home");
@@ -31,7 +31,7 @@ menuBtn.addEventListener("click", () => {
     }
     currentTab = "menu";
     clearContent();
-    menuOutput();
+    menuDisplay();
 });
 
 contactBtn.addEventListener("click", () => {
